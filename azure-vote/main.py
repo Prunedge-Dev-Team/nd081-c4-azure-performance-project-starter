@@ -7,6 +7,8 @@ import sys
 import logging
 from datetime import datetime
 
+import utils.transport
+import utils.session
 # App Insights
 # TODO: Import required libraries for App Insights
 
@@ -98,7 +100,7 @@ def index():
             return render_template("index.html", value1=int(vote1), value2=int(vote2), button1=button1, button2=button2, title=title)
 
 if __name__ == "__main__":
-    # comment line below when deploying to VMSS
-    app.run() # local
-    # uncomment the line below before deployment to VMSS
+    # TODO: Use the statement below when running locally
+    app.run() 
+    # TODO: Use the statement below before deployment to VMSS
     # app.run(host='0.0.0.0', threaded=True, debug=True) # remote
